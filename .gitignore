@@ -4,3 +4,5 @@ __pycache__/
 .pytest_cache/
 .taskgraph-state.json
 demo_out/
+taskgraph.bundle
+taskgraph.zip
